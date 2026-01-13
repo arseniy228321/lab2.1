@@ -1,0 +1,6 @@
+num1 = int(input("Введите 1 число: "))
+num2 = int(input("Введите 2 число: "))
+
+otvet = num1 + num2
+
+print(f"Сумма чисел {num1} и {num2} равна {otvet}")
